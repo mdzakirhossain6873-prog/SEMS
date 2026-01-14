@@ -1,0 +1,8 @@
+{
+  "name": "SEMS - School Education Management System",
+  "description": "A comprehensive school management platform featuring digital attendance, result management, AI tutor, and administrative controls with dual-language support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

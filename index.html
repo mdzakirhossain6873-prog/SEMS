@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#064e3b">
+  <title>SEMS - স্মার্ট এডুকেশন ম্যানেজমেন্ট সিস্টেম</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --nagad-emerald: #064e3b;
+      --nagad-emerald-light: #065f46;
+      --nagad-amber: #f59e0b;
+    }
+    body {
+      font-family: 'Hind Siliguri', 'Inter', sans-serif;
+      background-color: #f8fafc;
+      -webkit-tap-highlight-color: transparent;
+      overscroll-behavior-y: contain;
+      user-select: none;
+      height: 100vh;
+      width: 100vw;
+    }
+    .scrollbar-hide::-webkit-scrollbar { display: none; }
+    .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    .nagad-gradient {
+      background: linear-gradient(135deg, var(--nagad-emerald) 0%, var(--nagad-emerald-light) 100%);
+    }
+    .nagad-card {
+      box-shadow: 0 10px 25px -5px rgba(6, 78, 59, 0.08);
+    }
+    input, select, button { font-family: inherit; }
+    .animate-in {
+      animation: fadeIn 0.4s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    #root { height: 100%; width: 100%; display: flex; flex-direction: column; }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.474.0",
+    "react/": "https://esm.sh/react@^19.0.0/",
+    "react": "https://esm.sh/react@^19.0.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.0.0/",
+    "recharts": "https://esm.sh/recharts@^2.15.0"
+  }
+}
+</script>
+</head>
+<body class="text-gray-900 overflow-hidden">
+  <div id="root"></div>
+  <script type="module" src="./index.tsx"></script>
+</body>
+</html>
